@@ -1,0 +1,7 @@
+messenger:
+    transports:
+        async: '%env(MESSENGER_TRANSPORT_DSN)%'
+    routing:
+        'App\Message\SlowMessage': async
+        'App\Message\FastMessage': async
+        'App\Message\Ping': async
