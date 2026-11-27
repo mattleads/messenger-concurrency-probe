@@ -1,0 +1,177 @@
+  2.005 [info] Received message App\Message\SlowMessage
+ 62.115 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+ 62.408 [info] Received message App\Message\SlowMessage
+ 62.668 [info] Received message App\Message\SlowMessage
+ 62.914 [info] Received message App\Message\SlowMessage
+ 62.937 [info] Received message App\Message\SlowMessage
+ 65.444 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+ 65.465 [info] Received message App\Message\SlowMessage
+ 65.705 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+ 65.724 [info] Received message App\Message\FastMessage
+ 65.946 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+ 65.988 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+ 66.216 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 66.235 [info] Received message App\Message\FastMessage
+ 66.254 [info] Received message App\Message\FastMessage
+ 66.272 [info] Received message App\Message\FastMessage
+ 66.718 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 66.737 [info] Received message App\Message\FastMessage
+ 66.773 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 66.791 [info] Received message App\Message\FastMessage
+ 66.809 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 66.854 [info] Received message App\Message\FastMessage
+ 67.230 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 67.250 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 67.287 [info] Received message App\Message\FastMessage
+ 67.305 [info] Received message App\Message\FastMessage
+ 67.339 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 67.357 [info] Received message App\Message\FastMessage
+ 67.761 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 67.781 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 67.801 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 67.843 [info] Received message App\Message\FastMessage
+ 67.863 [info] Received message App\Message\FastMessage
+ 67.883 [info] Received message App\Message\FastMessage
+ 68.255 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 68.278 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 68.299 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 68.361 [info] Received message App\Message\FastMessage
+ 68.382 [info] Received message App\Message\FastMessage
+ 68.403 [info] Received message App\Message\FastMessage
+ 68.446 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+ 68.465 [info] Received message App\Message\FastMessage
+ 68.761 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 68.781 [info] Received message App\Message\FastMessage
+ 68.821 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 68.840 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 68.879 [info] Received message App\Message\FastMessage
+ 68.898 [info] Received message App\Message\FastMessage
+ 68.952 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 68.972 [info] Received message App\Message\Ping
+ 68.991 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 69.028 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 69.050 [info] Received message App\Message\Ping
+ 69.088 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 69.107 [info] Received message App\Message\Ping
+ 69.145 [info] Received message App\Message\Ping
+ 69.163 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 69.199 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 69.218 [info] Received message App\Message\Ping
+ 69.256 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 69.276 [info] Received message App\Message\Ping
+ 69.312 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 69.332 [info] Received message App\Message\Ping
+ 69.374 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 69.395 [info] Received message App\Message\Ping
+ 69.433 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 69.452 [info] Received message App\Message\Ping
+ 69.493 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 69.513 [info] Received message App\Message\Ping
+ 69.552 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 69.572 [info] Received message App\Message\Ping
+ 69.613 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 69.631 [info] Received message App\Message\Ping
+ 69.672 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 69.692 [info] Received message App\Message\Ping
+ 69.750 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 69.789 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 69.829 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 73.305 [info] Received message App\Message\Ping
+ 73.327 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 78.378 [info] Received message App\Message\Ping
+ 78.399 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 83.417 [info] Received message App\Message\Ping
+ 83.457 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 89.405 [info] Received message App\Message\Ping
+ 89.450 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 94.435 [info] Received message App\Message\Ping
+ 94.481 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+100.490 [info] Received message App\Message\SlowMessage
+100.511 [info] Received message App\Message\SlowMessage
+100.531 [info] Received message App\Message\SlowMessage
+100.551 [info] Received message App\Message\SlowMessage
+103.494 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+103.515 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+103.536 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+103.600 [info] Received message App\Message\SlowMessage
+103.622 [info] Received message App\Message\SlowMessage
+103.645 [info] Received message App\Message\FastMessage
+104.019 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+104.039 [info] Received message App\Message\FastMessage
+104.546 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+104.570 [info] Received message App\Message\FastMessage
+105.041 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+105.072 [info] Received message App\Message\FastMessage
+105.601 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+105.626 [info] Received message App\Message\FastMessage
+106.131 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+106.151 [info] Received message App\Message\FastMessage
+106.507 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+106.528 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+106.568 [info] Received message App\Message\FastMessage
+106.589 [info] Received message App\Message\FastMessage
+106.632 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+106.653 [info] Received message App\Message\FastMessage
+107.023 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+107.045 [info] Received message App\Message\FastMessage
+107.066 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+107.108 [info] Received message App\Message\FastMessage
+107.149 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+107.169 [info] Received message App\Message\FastMessage
+107.529 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+107.551 [info] Received message App\Message\FastMessage
+107.594 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+107.615 [info] Received message App\Message\FastMessage
+107.660 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+107.682 [info] Received message App\Message\FastMessage
+108.050 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+108.070 [info] Received message App\Message\FastMessage
+108.113 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+108.134 [info] Received message App\Message\FastMessage
+108.173 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+108.195 [info] Received message App\Message\FastMessage
+108.550 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+108.570 [info] Received message App\Message\FastMessage
+108.591 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+108.634 [info] Received message App\Message\FastMessage
+108.675 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+108.696 [info] Received message App\Message\Ping
+108.736 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+108.757 [info] Received message App\Message\Ping
+108.797 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+109.046 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+109.088 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+111.079 [info] Received message App\Message\Ping
+160.509 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+160.528 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+160.546 [info] Received message App\Message\Ping
+160.583 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+160.601 [info] Received message App\Message\Ping
+160.644 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+160.664 [info] Received message App\Message\Ping
+160.703 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+160.721 [info] Received message App\Message\Ping
+160.758 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+160.776 [info] Received message App\Message\Ping
+160.814 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+160.832 [info] Received message App\Message\Ping
+160.870 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+160.889 [info] Received message App\Message\Ping
+160.925 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+160.943 [info] Received message App\Message\Ping
+160.977 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+160.995 [info] Received message App\Message\Ping
+161.029 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+165.525 [info] Received message App\Message\Ping
+165.545 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+170.589 [info] Received message App\Message\Ping
+170.632 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+176.609 [info] Received message App\Message\Ping
+176.661 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+181.659 [info] Received message App\Message\Ping
+181.710 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+186.671 [info] Received message App\Message\Ping
+186.719 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+192.676 [info] Received message App\Message\Ping
+192.711 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+215.475 [info] Worker stopped due to time limit of 215s exceeded

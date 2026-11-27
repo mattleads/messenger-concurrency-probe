@@ -1,0 +1,12 @@
+spec=slow:10,slow:10,slow:10,slow:10 limit=25 concurrency=4 version=*
+  0.767 [info] Received message App\Message\SlowMessage
+ 10.838 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+ 11.216 [info] Received message App\Message\SlowMessage
+ 11.494 [info] Received message App\Message\SlowMessage
+ 11.786 [info] Received message App\Message\SlowMessage
+ 21.295 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+ 21.545 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+ 21.835 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+ 25.430 [info] Worker stopped due to time limit of 25s exceeded
+wall=25.50s
+ping waits (batch pid ms):

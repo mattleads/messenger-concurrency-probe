@@ -1,0 +1,21 @@
+spec=slow:10,fast,fast,fast,ping,ping,ping limit=15 concurrency=4 version=*
+  1.108 [info] Received message App\Message\SlowMessage
+  1.344 [info] Received message App\Message\FastMessage
+  2.228 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+  2.806 [info] Received message App\Message\FastMessage
+  3.067 [info] Received message App\Message\Ping
+  3.114 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+  3.138 [info] Received message App\Message\Ping
+  3.183 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+  3.207 [info] Received message App\Message\Ping
+  3.255 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+  3.278 [info] Received message App\Message\FastMessage
+  3.337 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+  3.631 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 11.133 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+ 15.453 [info] Worker stopped due to time limit of 15s exceeded
+wall=15.52s
+ping waits (batch pid ms):
+cold	52172	3949
+cold	52172	3950
+cold	52172	3952

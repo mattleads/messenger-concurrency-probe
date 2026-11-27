@@ -1,0 +1,22 @@
+spec=slow:10,fast,fast,fast,ping,ping,ping limit=7 concurrency=4 version=*
+  0.734 [info] Received message App\Message\SlowMessage
+ 10.786 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+ 11.071 [info] Received message App\Message\FastMessage
+ 11.628 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 11.898 [info] Received message App\Message\FastMessage
+ 12.147 [info] Received message App\Message\Ping
+ 12.167 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 12.212 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 12.234 [info] Received message App\Message\Ping
+ 12.285 [info] Received message App\Message\Ping
+ 12.326 [info] App\Message\Ping was handled successfully (acknowledging to transport).
+ 12.346 [info] Stopping worker.
+ 12.365 [info] Worker stopped due to maximum count of 7 messages processed
+ 12.385 [info] Received message App\Message\FastMessage
+ 12.424 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+ 12.729 [info] App\Message\FastMessage was handled successfully (acknowledging to transport).
+wall=12.77s
+ping waits (batch pid ms):
+cold	78094	13174
+cold	78094	13175
+cold	78163	13175

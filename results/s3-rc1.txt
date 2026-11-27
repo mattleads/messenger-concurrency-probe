@@ -1,0 +1,41 @@
+load=slow:60,slow:3,slow:3,slow:3,slow:3,slow:3,fast,fast,fast,fast,fast,fast,fast,fast,fast,fast,fast,fast,fast,fast,fast,fast,fast,fast,fast,fast (26 msgs) + 18 pings per batch, concurrency=4, time-limit=215
+worker log: results/s3-rc1.worker.log (     177 lines)
+ping waits (batch pid ms):
+cold	53344	67812
+cold	53344	62355
+cold	53344	56802
+cold	53344	51386
+cold	53344	45854
+cold	53344	40299
+cold	53344	34792
+cold	53344	29330
+cold	53344	23930
+cold	53344	18464
+cold	53344	13038
+cold	53344	7585
+cold	53344	2207
+cold	52449	211
+cold	52449	816
+cold	52449	458
+cold	52449	1030
+cold	52449	660
+warm	53416	8290
+warm	53416	2943
+warm	53344	39
+warm	52449	43862
+warm	53344	38234
+warm	52449	32503
+warm	53344	26058
+warm	52449	20714
+warm	52449	9882
+warm	53344	15280
+warm	53413	4414
+warm	52449	830
+warm	52449	429
+warm	52449	933
+warm	52449	418
+warm	52449	1169
+warm	52449	713
+warm	52449	162
+cold: n=18 avg=25390ms max=67812ms min=211ms
+warm: n=18 avg=11493ms max=43862ms min=39ms

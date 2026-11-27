@@ -1,0 +1,13 @@
+spec=slow:10,slow:10,slow:10,slow:10 limit=4 concurrency=4 version=*
+  0.962 [info] Received message App\Message\SlowMessage
+ 11.021 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+ 11.308 [info] Received message App\Message\SlowMessage
+ 11.565 [info] Received message App\Message\SlowMessage
+ 11.809 [info] Stopping worker.
+ 11.828 [info] Worker stopped due to maximum count of 4 messages processed
+ 11.852 [info] Received message App\Message\SlowMessage
+ 21.359 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+ 21.609 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+ 21.898 [info] App\Message\SlowMessage was handled successfully (acknowledging to transport).
+wall=21.94s
+ping waits (batch pid ms):
